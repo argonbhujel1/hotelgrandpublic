@@ -58,7 +58,7 @@ class _TypeView:
                         src = "/static/" + src
                     imgs.append(type("I", (), {"url": src, "alt": name})())
         self.images = imgs
-        self.primary_image = imgs[0].url if imgs else ""
+        self.primary_image = imgs[0].url if imgs else "/static/images/room-placeholder.svg"
         self.available_count = sum(
             1 for r in self.rooms if (getattr(r, "status", None) or "available").lower() in ("available", "clean", "")
         ) if self.rooms else 1
