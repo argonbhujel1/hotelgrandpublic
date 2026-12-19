@@ -30,7 +30,7 @@
       <article class="room-card animate-in">
         <div class="room-card-image">
           {% if room.primary_image %}
-          <img src="{{ room.primary_image }}" alt="{{ room.name }}" loading="lazy">
+          <img src="{{ room.primary_image }}" alt="{{ room.name }}" loading="lazy" onerror="this.onerror=null;this.src='/static/images/room-placeholder.svg';">
           {% else %}
           <div class="img-placeholder">{{ room.name[0] }}</div>
           {% endif %}
