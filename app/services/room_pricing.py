@@ -1,7 +1,7 @@
 """
 Room pricing service – single source of truth for all price calculations.
-Monday–Friday: Normal Rate = base_price
-Saturday–Sunday: Weekend Offer = base_price - WEEKEND_DISCOUNT
+Sunday–Thursday: Normal Rate = base_price
+Friday–Saturday: Weekend Offer = base_price - WEEKEND_DISCOUNT
 """
 from datetime import date, timedelta
 from decimal import Decimal
@@ -12,8 +12,8 @@ WEEKEND_DISCOUNT = 200  # Rs.
 
 
 def is_weekend(d: date) -> bool:
-    """Saturday=5, Sunday=6. Friday is NOT weekend."""
-    return d.weekday() >= 5
+    """Friday=4 and Saturday=5 are discounted nights."""
+    return d.weekday() in (4, 5)
 
 
 def nightly_rate(base_price, d: date) -> Decimal:
@@ -54,7 +54,7 @@ def calculate_stay(base_price, check_in: date, check_out: date) -> dict:
         "total_nights": len(nights),
         "total_amount": float(total),
         "base_price": float(Decimal(str(base_price))),
-        "weekend_rate": float(nightly_rate(base_price, date(2024, 1, 6))),  # a Saturday
+        "weekend_rate": float(nightly_rate(base_price, date(2024, 1, 5))),  # a Saturday
         "normal_rate": float(Decimal(str(base_price))),
     }
 
