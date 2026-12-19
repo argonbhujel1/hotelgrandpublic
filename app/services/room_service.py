@@ -25,6 +25,7 @@ def _rates(base):
 
 class _TypeView:
     def __init__(self, name, rooms=None, rt=None):
+        self.id = rt.id if rt is not None else None
         self.name = name
         self.slug = (rt.slug if rt and rt.slug else name.lower().replace(" ", "-"))
         self.rooms = rooms or []
