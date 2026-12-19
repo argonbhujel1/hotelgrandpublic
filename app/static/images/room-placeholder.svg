@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Hotel room interior illustration">
+<defs>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#e9e2d5"/><stop offset="1" stop-color="#cfc2ad"/></linearGradient>
+ <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#9b7758"/><stop offset="1" stop-color="#5e4637"/></linearGradient>
+ <linearGradient id="linen" x2="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#d9d2c6"/></linearGradient>
+ <linearGradient id="wood" x2="1" y2="1"><stop stop-color="#6f4d36"/><stop offset="1" stop-color="#3e2b22"/></linearGradient>
+</defs>
+<rect width="1200" height="720" fill="url(#wall)"/>
+<rect x="70" y="70" width="320" height="300" rx="8" fill="#f8f4ec" stroke="#8b7964" stroke-width="14"/>
+<rect x="90" y="90" width="280" height="260" fill="#9eb6bd"/>
+<path d="M230 90v260M90 220h280" stroke="#f8f4ec" stroke-width="14"/>
+<path d="M90 90l280 260M370 90L90 350" stroke="#ffffff" stroke-opacity=".18" stroke-width="5"/>
+<rect x="0" y="500" width="1200" height="220" fill="url(#floor)"/>
+<rect x="220" y="410" width="760" height="180" rx="18" fill="url(#wood)"/>
+<rect x="245" y="330" width="710" height="205" rx="22" fill="url(#linen)"/>
+<rect x="285" y="350" width="290" height="110" rx="18" fill="#fff" stroke="#d6cec1" stroke-width="5"/>
+<rect x="615" y="350" width="290" height="110" rx="18" fill="#fff" stroke="#d6cec1" stroke-width="5"/>
+<path d="M245 485h710v65H245z" fill="#b7a58c"/>
+<rect x="1000" y="300" width="120" height="220" rx="6" fill="url(#wood)"/>
+<rect x="1020" y="320" width="80" height="110" fill="#d9c8ac"/>
+<rect x="1020" y="450" width="80" height="55" fill="#9e896c"/>
+<circle cx="1080" cy="450" r="6" fill="#e5d2a9"/>
+<path d="M0 615h1200" stroke="#ead8bd" stroke-opacity=".35" stroke-width="4"/>
+<g fill="#c9a66b" opacity=".8"><circle cx="112" cy="455" r="42"/><path d="M112 495v80M80 575h64" stroke="#654a34" stroke-width="12" fill="none"/></g>
+<rect x="0" y="0" width="1200" height="720" fill="#1a1712" opacity=".06"/>
+</svg>
